@@ -1,0 +1,48 @@
+[2026-02-05T20:03:23.926Z] Admit Request Received {"section":"A","admissionFeeAmount":"22000.00","annualFeeAmount":"27500.00","admissionPaid":"22000.00","annualPaid":"","admissionPaymentMethod":"offline","admissionPaymentDate":"","admissionTransactionId":"","annualPaymentMethod":"offline","annualPaymentDate":"","annualTransactionId":""}
+[2026-02-05T20:03:23.933Z] Updated Admission Fee Record with payment {"fee_record_id":112,"student_id":102,"amount":22000}
+[2026-02-05T20:03:23.933Z] Annual Fee Record created (pending) {"paidAnnual":0}
+[2026-02-05T20:03:23.934Z] Admission process completed successfully 
+[2026-02-06T05:13:00.436Z] Admit Request Received {"section":"A","admissionFeeAmount":"22000.00","annualFeeAmount":"36400.00","admissionPaid":"22000.00","annualPaid":"45","admissionPaymentMethod":"offline","admissionPaymentDate":"","admissionTransactionId":"","annualPaymentMethod":"offline","annualPaymentDate":"","annualTransactionId":""}
+[2026-02-06T05:13:00.444Z] Updated Admission Fee Record with payment {"fee_record_id":114,"student_id":103,"amount":22000}
+[2026-02-06T05:13:00.445Z] Updated Annual Fee Record with payment {"fee_record_id":115,"student_id":103,"amount":45}
+[2026-02-06T05:13:00.446Z] Admission process completed successfully 
+[2026-02-06T05:45:09.840Z] Admit Request Received {"section":"A","admissionFeeAmount":"22000.00","annualFeeAmount":"45800.00","admissionPaid":"22000","annualPaid":"5000","admissionPaymentMethod":"offline","admissionPaymentDate":"","admissionTransactionId":"","annualPaymentMethod":"offline","annualPaymentDate":"","annualTransactionId":""}
+[2026-02-06T05:45:09.850Z] Updated Admission Fee Record with payment {"fee_record_id":116,"student_id":104,"amount":22000}
+[2026-02-06T05:45:09.851Z] Updated Annual Fee Record with payment {"fee_record_id":117,"student_id":104,"amount":5000}
+[2026-02-06T05:45:09.851Z] Admission process completed successfully 
+[2026-02-06T06:06:33.033Z] Admit Request Received {"section":"A","admissionFeeAmount":"22000.00","annualFeeAmount":"27500.00","admissionPaid":"22000.00","annualPaid":"","admissionPaymentMethod":"offline","admissionPaymentDate":"","admissionTransactionId":"","annualPaymentMethod":"offline","annualPaymentDate":"","annualTransactionId":""}
+[2026-02-06T06:06:49.063Z] Admit Request Received {"section":"A","admissionFeeAmount":"22000.00","annualFeeAmount":"27500.00","admissionPaid":"22000.00","annualPaid":"","admissionPaymentMethod":"offline","admissionPaymentDate":"","admissionTransactionId":"","annualPaymentMethod":"offline","annualPaymentDate":"","annualTransactionId":""}
+[2026-02-06T06:07:46.523Z] Admit Request Received {"section":"A","admissionFeeAmount":"22000.00","annualFeeAmount":"27500.00","admissionPaid":"22000.00","annualPaid":"","admissionPaymentMethod":"offline","admissionPaymentDate":"","admissionTransactionId":"","annualPaymentMethod":"offline","annualPaymentDate":"","annualTransactionId":""}
+[2026-02-06T06:09:47.591Z] Admit Request Received {"section":"A","admissionFeeAmount":"22000.00","annualFeeAmount":"37500.00","admissionPaid":"22000.00","annualPaid":"","admissionPaymentMethod":"offline","admissionPaymentDate":"","admissionTransactionId":"","annualPaymentMethod":"offline","annualPaymentDate":"","annualTransactionId":""}
+[2026-02-06T06:09:47.599Z] Updated Admission Fee Record with payment {"fee_record_id":118,"student_id":105,"amount":22000}
+[2026-02-06T06:09:47.600Z] Annual Fee Record created (pending) {"paidAnnual":0}
+[2026-02-06T06:09:47.601Z] Admission process completed successfully 
+[2026-02-06T06:23:41.187Z] Admit Request Received {"section":"A","admissionFeeAmount":"22000.00","annualFeeAmount":"25300.00","admissionPaid":"22000.00","annualPaid":"55","admissionPaymentMethod":"offline","admissionPaymentDate":"","admissionTransactionId":"","annualPaymentMethod":"online","annualPaymentDate":"2026-02-06","annualTransactionId":"fhgfh324"}
+[2026-02-06T06:23:41.191Z] Updated Admission Fee Record with payment {"fee_record_id":120,"student_id":106,"amount":22000}
+[2026-02-06T06:23:41.193Z] Updated Annual Fee Record with payment {"fee_record_id":121,"student_id":106,"amount":55}
+[2026-02-06T06:23:41.194Z] Admission process completed successfully 
+[2026-02-06T07:54:34.679Z] Admit Request Received {"section":"A","admissionFeeAmount":"22000.00","annualFeeAmount":"54500.00","admissionPaid":"22000.00","annualPaid":"5000","admissionPaymentMethod":"online","admissionPaymentDate":"2026-02-06","admissionTransactionId":"hfdfd1234(bank transfer)","annualPaymentMethod":"offline","annualPaymentDate":"","annualTransactionId":""}
+[2026-02-06T07:54:34.687Z] Updated Admission Fee Record with payment {"fee_record_id":124,"student_id":109,"amount":22000}
+[2026-02-06T07:54:34.689Z] Updated Annual Fee Record with payment {"fee_record_id":125,"student_id":109,"amount":5000}
+[2026-02-06T07:54:34.689Z] Admission process completed successfully 
+[2026-02-06T12:01:59.787Z] Admit Request Received {"section":"A","admissionFeeAmount":"22000.00","annualFeeAmount":"55500.00","admissionPaid":"22000.00","annualPaid":"","admissionPaymentMethod":"offline","admissionPaymentDate":"","admissionTransactionId":"","annualPaymentMethod":"offline","annualPaymentDate":"","annualTransactionId":""}
+[2026-02-06T12:01:59.796Z] Updated Admission Fee Record with payment {"fee_record_id":128,"student_id":110,"amount":22000}
+[2026-02-06T12:01:59.797Z] Annual Fee Record created (pending) {"paidAnnual":0}
+[2026-02-06T12:01:59.797Z] Admission process completed successfully 
+[2026-02-06T12:02:40.281Z] Admit Request Received {"section":"A","admissionFeeAmount":"22000.00","annualFeeAmount":"36400.00","admissionPaid":"22000.00","annualPaid":"","admissionPaymentMethod":"offline","admissionPaymentDate":"","admissionTransactionId":"","annualPaymentMethod":"offline","annualPaymentDate":"","annualTransactionId":""}
+[2026-02-06T12:02:40.286Z] Updated Admission Fee Record with payment {"fee_record_id":130,"student_id":111,"amount":22000}
+[2026-02-06T12:02:40.287Z] Annual Fee Record created (pending) {"paidAnnual":0}
+[2026-02-06T12:02:40.288Z] Admission process completed successfully 
+[2026-02-07T13:48:08.456Z] Admit Request Received {"section":"A","admissionFeeAmount":"22000.00","annualFeeAmount":"46800.00","admissionPaid":"22000.00","annualPaid":"34","admissionPaymentMethod":"online","admissionPaymentDate":"2026-02-08","admissionTransactionId":"gfhdb657","annualPaymentMethod":"offline","annualPaymentDate":"","annualTransactionId":""}
+[2026-02-07T13:49:35.795Z] Admit Request Received {"section":"A","admissionFeeAmount":"22000.00","annualFeeAmount":"46800.00","admissionPaid":"22000.00","annualPaid":"","admissionPaymentMethod":"offline","admissionPaymentDate":"","admissionTransactionId":"","annualPaymentMethod":"offline","annualPaymentDate":"","annualTransactionId":""}
+[2026-02-07T13:49:35.801Z] Updated Admission Fee Record with payment {"fee_record_id":132,"student_id":114,"amount":22000}
+[2026-02-07T13:49:35.802Z] Annual Fee Record created (pending) {"paidAnnual":0}
+[2026-02-07T13:49:35.802Z] Admission process completed successfully 
+[2026-02-08T04:59:42.219Z] Admit Request Received {"section":"A","admissionFeeAmount":"22000.00","annualFeeAmount":"27500.00","admissionPaid":"22000.00","annualPaid":"10","admissionPaymentMethod":"offline","admissionPaymentDate":"","admissionTransactionId":"","annualPaymentMethod":"offline","annualPaymentDate":"","annualTransactionId":""}
+[2026-02-08T04:59:42.225Z] Updated Admission Fee Record with payment {"fee_record_id":141,"student_id":118,"amount":22000}
+[2026-02-08T04:59:42.226Z] Updated Annual Fee Record with payment {"fee_record_id":142,"student_id":118,"amount":10}
+[2026-02-08T04:59:42.227Z] Admission process completed successfully 
+[2026-02-08T05:17:50.117Z] Admit Request Received {"section":"A","admissionFeeAmount":"25000.00","annualFeeAmount":"27500.00","admissionPaid":"25000.00","annualPaid":"44","admissionPaymentMethod":"offline","admissionPaymentDate":"","admissionTransactionId":"","annualPaymentMethod":"offline","annualPaymentDate":"","annualTransactionId":""}
+[2026-02-08T05:17:50.127Z] Updated Admission Fee Record with payment {"fee_record_id":151,"student_id":121,"amount":25000}
+[2026-02-08T05:17:50.128Z] Updated Annual Fee Record with payment {"fee_record_id":152,"student_id":121,"amount":44}
+[2026-02-08T05:17:50.128Z] Admission process completed successfully 
